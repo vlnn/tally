@@ -464,7 +464,7 @@ The by-tag table follows the totals, over the whole range.
 With [SwiftBar](https://github.com/swiftbar/SwiftBar) installed, `t bar` ↩ writes a plugin into
 its plugin folder (read from SwiftBar's own settings, or from **SwiftBar plugins** if that
 fails). The menu bar then shows the running task and its time, `parser #lexer 1:42`, or
-the unclaimed counter (`30m unclaimed`) or `tally` when nothing runs, refreshed every thirty seconds and the moment you start or stop
+the unclaimed counter (`30m unclaimed`) or just a stopwatch icon when nothing runs, refreshed every thirty seconds and the moment you start or stop
 anything from Alfred. Its menu is the bare `t` list: Stop, the recent tasks (click resumes),
 Today, Open Tally, and at the bottom SwiftBar's own submenu for its preferences, refresh and
 quit.

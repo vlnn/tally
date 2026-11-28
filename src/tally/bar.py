@@ -13,7 +13,7 @@ from tally import gaps, present, remind, store
 
 PLUGIN = "tally.30s.sh"
 OPEN_T = "alfred://runtrigger/com.anokhin.tally/open/?argument="
-IDLE = "tally"
+IDLE = ":stopwatch:"
 WIDTH = 18
 PASSED = (
     "alfred_workflow_data",

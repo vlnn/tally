@@ -14,7 +14,7 @@ def test_status_is_the_running_task_and_its_time(db, sample):
 def test_status_when_idle(db, logged):
     logged(9, 0, "mail")
     logged(9, 30, "")
-    assert bar.status(db, NOW) == bar.IDLE, "something clickable, nothing to report"
+    assert bar.status(db, NOW) == ":stopwatch:", "an SF Symbol to click, no words in the bar"
 
 
 def test_long_lines_are_shortened_for_the_menu_bar(db, logged):
